@@ -1,0 +1,13 @@
+﻿gate_id,description,responsible,status,commit,test_ids,evidence_ref,reviewer,decision_date,notes
+G0,Machbarkeit,Lead,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G1,Engine,Engine engineer,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G2,Genauigkeit,Methodologist/QA,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G3,Handlung,Integration engineer,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G4,Wirkung,Independent QA,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G5,Auth/Recovery,Security/QA,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G6,Privacy/Security,Independent Security QA,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G7,Suchmaschinen,Integration QA,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G8,UX/Visual,Independent UX QA,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G9,Build/Distribution,Build/QA,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G10,E2E,Independent QA,NOT_TESTED,,,,,,Seed only; see MWO section 8
+G11,Release,Peter / owner,NOT_TESTED,,,,,,Seed only; see MWO section 8
