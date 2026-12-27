@@ -1,0 +1,25 @@
+# Never commit credentials or private runtime evidence
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+*credentials*
+*secret*
+private/
+local-data/
+runtime-logs/
+user-exports/
+user-backups/
+*.tmp
+~$*
+.DS_Store
+__pycache__/
+.venv/
+build-cache/
+*.log
+# Release artifacts only after Gate G11 and explicit release procedure
+release/*.xlsm
+release/*.exe
+release/*.zip
