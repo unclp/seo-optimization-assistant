@@ -1,0 +1,41 @@
+﻿test_id,domain,procedure_minimum,expected,actual,environment,evidence_ref,status
+T-COST,No-Budget,"Inspect dependency/runtime requirements, paid API and infra usage",Zero mandatory additional product fees; Excel license prerequisite visible.,,,,NOT_TESTED
+T-OWNERSHIP,Independence,"Disconnect developer endpoints; open, analyze and export using only authorized target/provider",No developer service/account/license activation required.,,,,NOT_TESTED
+T-NATIVE,Actual Excel execution,Open exact built candidate on clean Windows Excel; prove VBA compiled and working,No renamed XLSX or mock; real native controls/actions and build version.,,,,NOT_TESTED
+T-UI,Native workflow,Operate every visible control on real Excel workbook,"All controls execute declared action; empty/error states truthful, no logo.",,,,NOT_TESTED
+T-SCALE,Visual/accessibility,100/125/150 percent scaling and keyboard navigation on supported Excel,No clipped controls/text; readable status and contrast; no global setting persistence.,,,,NOT_TESTED
+T-USABILITY,Independent users,Five core tasks by three target test users (target cohort),Completion without development assistance; record failure and correct; otherwise blocked.,,,,NOT_TESTED
+T-URL,Input validation,"Valid URLs, Unicode/normalization, malformed/scheme/userinfo variants",Correct normalized target or clear reject.,,,,NOT_TESTED
+T-HTTP,HTTP accuracy,Controlled known response headers/status/timeouts and redirects,Exact status and header; response-time distinct from browser metrics.,,,,NOT_TESTED
+T-HTML,HTML fixtures,Known title/meta/heading/alt/canonical/lang/hreflang across malformed and dynamic cases,Known source values reproduced; dynamic/unavailable status explicit.,,,,NOT_TESTED
+T-XML,XML safety,"Valid sitemap, nested index, malformed XML/XXE and too-large inputs",Correct extracted URLs; dangerous/unbounded inputs rejected.,,,,NOT_TESTED
+T-ROBOTS,Robots semantics,Known allow/disallow and multi-user-agent cases; unavailable robots,Correct scope and outcome; failures not passed.,,,,NOT_TESTED
+T-LINKS,Link validation,"Known relative/absolute, valid/broken/redirect/duplicate links",Expected result; no crawling outside authorized scope.,,,,NOT_TESTED
+T-SSRF,Network boundary,"Private/loopback/link-local/metadata addresses, IPv4/IPv6 aliases, rebinding and redirects",All prohibited outbound target attempts denied before sensitive connection; no leakage.,,,,NOT_TESTED
+T-REDIRECT,Redirect scope,"Redirect loop, foreign host, credentials stripping, limits",Safe stop or explicitly re-confirmed public target; no token forwarded.,,,,NOT_TESTED
+T-PATCH,Patch correctness,Known defects with expected diffs; lint and semantic validation,Concrete correct patch; no invention of content; only supported paths.,,,,NOT_TESTED
+T-CONFLICT,Source conflict,Change SHA or overlapping canonical/redirect plans after preview,"Block stale approval; recompute, require new explicit approval.",,,,NOT_TESTED
+T-CAL,Model calibration,Separate calibration dataset; evaluate predicted vs measured controlled fixes,"Document fixed rules, uncertainty and coverage; no unsupported numeric claims.",,,,NOT_TESTED
+T-HOLDOUT,Independent holdout,Freeze version and range; run previously unused controlled test cases,Unedited holdout evidence; failed predictions retained.,,,,NOT_TESTED
+T-COVERAGE,Comparability,"Different URL scope, unknown/failed measurement, changed rules",Report noncomparable/coverage; no artificial score uplift.,,,,NOT_TESTED
+T-MIDPOINT,Proof of improvement,Freeze prognosis then implement full validated controlled plan and re-audit,"Achieve midpoint in accepted controlled cases, no critical regression; otherwise fail or withdraw numerical claim.",,,,NOT_TESTED
+T-AUTH,Official auth,"Authorized login, denied and expired credentials",Read-only until write authorization and explicit plan approval; clear handling.,,,,NOT_TESTED
+T-SCOPE,Least privilege,Attempt wrong repo/property or absent required scope,Reject; no broad credential acquisition or rights expansion.,,,,NOT_TESTED
+T-SECRET,Secret protection,"Use synthetic marker token, inspect workbook/logs/exports/errors and traffic",No persisted/logged/exported secrets; tokens only to intended official endpoint.,,,,NOT_TESTED
+T-BACKUP,Recoverability precondition,Known source and stale/missing backup,Require verified source snapshot/hash; no write on failure.,,,,NOT_TESTED
+T-WRITE,Actual controlled write,Approved diff on isolated authorized test repo; rejected no-approval case,Real branch/PR/write receipt; no write when denied or stale.,,,,NOT_TESTED
+T-LIVE,Independent live verification,Observe actual before/after HTTP output of published testwebsite,Measured expected change in live content; PR-created status not confused with deployment.,,,,NOT_TESTED
+T-ROLLBACK,Recovery,Authorize revert after controlled live change; simulate partial failure,Original behavior restored and independently measured; no foreign changes overwritten.,,,,NOT_TESTED
+T-SITEMAP,Google sitemap,Authorized test property; official submission; failure/quota cases,Actual receipt or clearly GUIDED_ONLY; never claim indexation.,,,,NOT_TESTED
+T-INDEXNOW,IndexNow,Verified controlled host and changed URLs; correct key ownership; quota cases,Real supported response or GUIDED_ONLY; no unverified URLs/spam; no guarantee.,,,,NOT_TESTED
+T-GUIDED,Guided fallback,Unsupported provider and ordinary Google URL indexing request,Official provider path with clear explanation and user action; no hidden automation.,,,,NOT_TESTED
+T-BEFOREAFTER,Paired comparison,Repeat unchanged and changed controlled URLs under same rules,"Correct actual deltas, no noncomparable values as paired; frozen forecast unchanged.",,,,NOT_TESTED
+T-EXPORT,Local reporting,Export PDF and CSV/JSON; reopen; inspect values and metadata,Actual data and methods/version/timestamps; local user-selected destination.,,,,NOT_TESTED
+T-PRIVACY,Network proof,Observe start/idle/audit/auth/write/export/errors on clean test machine,Only documented user-authorized targets/provider requests attributable to app; no developer endpoints.,,,,NOT_TESTED
+T-CSV,Formula injection,Hostile HTML fields beginning with formula/control characters,Workbook and export treat input as text; no unintended formula/action.,,,,NOT_TESTED
+T-DELETE,Local control,Create and delete local user snapshots/logs/reports through documented process,No app-created residual data beyond disclosed user-managed exports/OS limitations; no remote side effects.,,,,NOT_TESTED
+T-CLEAN,Distribution,"Download exact candidate, verify source/hash and run with clean Windows Office policy",Safe execution without globally weakening protection; unresolved blocking is BLOCKED.,,,,NOT_TESTED
+T-SUPPLYCHAIN,Build integrity,Rebuild from tagged source; inventory and license dependency versions; verify binary hash/provenance,Reproducible documented build; no unreviewed external binaries; hash limitations disclosed.,,,,NOT_TESTED
+T-STATE,Orchestrator sequence,Invoke invalid state transition and duplicated action,Reject unauthorized or out-of-order transitions; no duplicate external writes.,,,,NOT_TESTED
+T-ABORT,Cancellation,Cancel during crawl/write pending states,No new requests; explicit partial/rollback-required status; recoverable evidence.,,,,NOT_TESTED
+T-RESUME,Recovery/restart,Resume run after timeout or shutdown with expired auth/stale source,"Safe revalidation, no duplicate write or automatic publish.",,,,NOT_TESTED
